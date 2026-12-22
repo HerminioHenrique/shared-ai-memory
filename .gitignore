@@ -1,0 +1,7 @@
+# Never commit a real memory, its backups or its local settings.
+*.zip
+*.log
+config.json
+registry.json
+.obsidian/
+desktop.ini
